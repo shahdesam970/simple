@@ -1,0 +1,48 @@
+body {
+    background: #f4f7f6;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.contact-box {
+    background: white;
+    padding: 30px;
+    border-radius: 12px; /* نفس انحناء الحواف الموحد */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    width: 320px;
+    text-align: center;
+}
+
+/* توحيد ستايل المدخلات بناءً على المهمة السابقة */
+input, textarea, button {
+    width: 100%;
+    margin-bottom: 15px;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px; /* Consistent styling */
+    box-sizing: border-box;
+}
+
+input:focus, textarea:focus {
+    border-color: #4a90e2;
+    outline: none;
+}
+
+button {
+    background: #4a90e2;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #357abd;
+}
+
+.hidden { display: none; color: green; margin-top: 10px; }

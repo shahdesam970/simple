@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Contact Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="contact-box">
+        <h3>Contact Us</h3>
+        <form id="simpleForm">
+            <input type="text" placeholder="Your Name" required>
+            
+            <input type="email" placeholder="Your Email" required>
+            
+            <textarea placeholder="How can we help?" rows="4" required></textarea>
+            
+            <button type="submit">Send Message</button>
+        </form>
+        <p id="status" class="hidden">Thanks! We'll talk soon.</p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
